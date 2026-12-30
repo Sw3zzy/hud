@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "ru.shizuu.rpmhud.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "InGameHudMixin",
+    "BossBarHudMixin",
+    "BossBarAccessor",
+    "ChatHudMixin",
+    "InventoryScreenMixin",
+    "SlotAccessor",
+    "ScreenMixin",
+    "ClientTickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
